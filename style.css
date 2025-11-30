@@ -1,0 +1,47 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    align-items: center;
+}
+header{
+    background-color: black;
+    display: flex;
+    height: 15vh;
+    color: white;
+align-items: center;
+
+}
+#img{
+ 
+    width: 175px;
+    padding: 16pxx,16px;
+    margin: 50px;
+
+}
+ul{
+    color: white;
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    margin-left: 200px;
+}
+#get{
+    border: 1px solid white;
+    border-radius: 50px;
+    gap: 15px;
+    color: white;
+    background-color:black ;padding: 10px;
+    padding: 10px;
+    margin: 10px;
+    align-items: center;
+    justify-content: left;
+
+}
+#got{
+    border: 1px solid white;
+    border-radius: 50px;
+    gap: 15px;
+    color: white;
+    background-color:rgb(221, 14, 14) ;
+    padding: 10px;
+}
